@@ -1,7 +1,7 @@
 # Queue Companion
 
-A Spotify desktop extension (built on Spicetify) that adds a prompt bar inside Spotify's Queue panel. You type what you feel like listening to, and it uses the ChatGPT or Claude API to pick songs and add them directly to your queue.
+My friend and I were making fun of the native Spotify "DJ" feature and agreed we hated it. I wanted a way to just ask for a genre, an artist, or whatever and turn it into a queue.
 
-There is also a small mobile web version in `mobile/`.
+It puts a simple search bar inside Spotify's Queue panel (built on Spicetify) backed by the ChatGPT or Claude API, defaulting to 15 songs and up to 50. There is also a mobile web version in `mobile/` so it syncs across devices.
 
 ![Queue Companion in Spotify](docs/screenshots/plugin-preview.png)
